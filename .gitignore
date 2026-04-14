@@ -1,0 +1,23 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Runtime logs
+logs/
+server_log.txt
+*.log
+
+# Local secrets / machine config
+server.cfg
+*.env
+
+# Build artifacts
+*.amx
+
+# Pawno local files
+pawno/pawn-memory/
+pawno/*.suo
+pawno/*.user
+pawno/*.opendb
