@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Comandos clave del gamemode">
+  <rect width="1200" height="720" fill="#0f172a"/>
+  <text x="600" y="62" text-anchor="middle" fill="#f8fafc" font-family="Verdana, Arial, sans-serif" font-size="38" font-weight="700">Comandos Clave - Gamemode Base</text>
+
+  <g font-family="Verdana, Arial, sans-serif" font-size="22">
+    <rect x="60" y="120" width="340" height="250" rx="18" fill="#1e293b" stroke="#22d3ee"/>
+    <text x="90" y="165" fill="#67e8f9" font-weight="700">Rol y Chat</text>
+    <text x="90" y="205" fill="#e2e8f0">/n  /b  /gritar</text>
+    <text x="90" y="240" fill="#e2e8f0">/susurrar  /r  /megafono</text>
+    <text x="90" y="275" fill="#e2e8f0">/m  /3</text>
+
+    <rect x="430" y="120" width="340" height="250" rx="18" fill="#1e293b" stroke="#84cc16"/>
+    <text x="460" y="165" fill="#bef264" font-weight="700">Telefonia e Inventario</text>
+    <text x="460" y="205" fill="#e2e8f0">/llamar  /contestar  /colgar</text>
+    <text x="460" y="240" fill="#e2e8f0">/numero  /guia</text>
+    <text x="460" y="275" fill="#e2e8f0">/inventario  /vender  /aceptar</text>
+    <text x="460" y="310" fill="#e2e8f0">/consumir</text>
+
+    <rect x="800" y="120" width="340" height="250" rx="18" fill="#1e293b" stroke="#f59e0b"/>
+    <text x="830" y="165" fill="#fcd34d" font-weight="700">Policia y Vehiculos</text>
+    <text x="830" y="205" fill="#e2e8f0">/uniforme policia  /placa</text>
+    <text x="830" y="240" fill="#e2e8f0">/armas  /chaleco  /barrera</text>
+    <text x="830" y="275" fill="#e2e8f0">/arrancar  /detener  /seguro</text>
+    <text x="830" y="310" fill="#e2e8f0">/estacionar  /localizar</text>
+
+    <rect x="240" y="420" width="720" height="220" rx="20" fill="#111827" stroke="#38bdf8"/>
+    <text x="600" y="470" text-anchor="middle" fill="#e0f2fe" font-size="28" font-weight="700">Admin y Moderacion</text>
+    <text x="600" y="515" text-anchor="middle" fill="#e2e8f0">/modmenu  /setadmin  /setskin  /darcoins  /tp</text>
+    <text x="600" y="555" text-anchor="middle" fill="#94a3b8">Comandos base listos para escalar con nuevas facciones y economias.</text>
+  </g>
+</svg>

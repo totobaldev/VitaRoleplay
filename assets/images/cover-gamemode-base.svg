@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="VitaRoleplay Gamemode Base cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b3b2f"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1120" cy="120" r="220" fill="#22d3ee" opacity="0.12"/>
+  <circle cx="170" cy="520" r="180" fill="#84cc16" opacity="0.14"/>
+  <rect x="84" y="92" width="1112" height="456" rx="24" fill="#0b1223" opacity="0.65"/>
+
+  <text x="130" y="230" fill="#f8fafc" font-family="Verdana, Arial, sans-serif" font-size="70" font-weight="700">VitaRoleplay</text>
+  <text x="130" y="290" fill="#e2e8f0" font-family="Verdana, Arial, sans-serif" font-size="36" font-weight="600">Gamemode Base para SA-MP 0.3.7</text>
+  <rect x="130" y="322" width="420" height="6" rx="3" fill="url(#line)"/>
+
+  <text x="130" y="390" fill="#cbd5e1" font-family="Verdana, Arial, sans-serif" font-size="26">Login MySQL  |  Policia  |  Telefonia  |  Robos  |  Inventario</text>
+  <text x="130" y="435" fill="#94a3b8" font-family="Verdana, Arial, sans-serif" font-size="23">Base lista para extender sistemas RP con comandos y persistencia.</text>
+
+  <g transform="translate(875,332)">
+    <rect x="0" y="0" width="250" height="156" rx="18" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+    <text x="18" y="42" fill="#67e8f9" font-family="Verdana, Arial, sans-serif" font-size="21" font-weight="700">Estado del Repo</text>
+    <text x="18" y="74" fill="#e2e8f0" font-family="Verdana, Arial, sans-serif" font-size="18">Source-only</text>
+    <text x="18" y="103" fill="#e2e8f0" font-family="Verdana, Arial, sans-serif" font-size="18">Seguro para publicar</text>
+    <text x="18" y="132" fill="#e2e8f0" font-family="Verdana, Arial, sans-serif" font-size="18">Listo para forks</text>
+  </g>
+</svg>

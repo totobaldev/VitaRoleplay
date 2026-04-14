@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-label="Mapa de sistemas VitaRoleplay">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg2)"/>
+
+  <text x="700" y="70" text-anchor="middle" fill="#0f172a" font-family="Verdana, Arial, sans-serif" font-size="42" font-weight="700">Mapa de Sistemas - VitaRoleplay Base</text>
+
+  <rect x="520" y="360" width="360" height="170" rx="24" fill="#0f172a"/>
+  <text x="700" y="425" text-anchor="middle" fill="#f8fafc" font-family="Verdana, Arial, sans-serif" font-size="34" font-weight="700">bare.pwn</text>
+  <text x="700" y="467" text-anchor="middle" fill="#cbd5e1" font-family="Verdana, Arial, sans-serif" font-size="22">Core del gamemode</text>
+
+  <g font-family="Verdana, Arial, sans-serif" font-size="20" fill="#0f172a">
+    <rect x="90" y="160" width="290" height="110" rx="16" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="235" y="210" text-anchor="middle" font-weight="700">Login y Registro</text>
+    <text x="235" y="240" text-anchor="middle">MySQL + Dialogos</text>
+
+    <rect x="420" y="150" width="290" height="110" rx="16" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="565" y="200" text-anchor="middle" font-weight="700">Inventario</text>
+    <text x="565" y="230" text-anchor="middle">Items y economia</text>
+
+    <rect x="760" y="150" width="290" height="110" rx="16" fill="#fef3c7" stroke="#d97706"/>
+    <text x="905" y="200" text-anchor="middle" font-weight="700">Telefonia</text>
+    <text x="905" y="230" text-anchor="middle">Llamadas y servicios</text>
+
+    <rect x="1080" y="160" width="250" height="110" rx="16" fill="#fee2e2" stroke="#dc2626"/>
+    <text x="1205" y="210" text-anchor="middle" font-weight="700">Robos</text>
+    <text x="1205" y="240" text-anchor="middle">24/7 y Sex Shop</text>
+
+    <rect x="70" y="640" width="280" height="110" rx="16" fill="#ede9fe" stroke="#7c3aed"/>
+    <text x="210" y="690" text-anchor="middle" font-weight="700">Policia</text>
+    <text x="210" y="720" text-anchor="middle">Rangos, SWAT, radio</text>
+
+    <rect x="390" y="650" width="280" height="110" rx="16" fill="#cffafe" stroke="#0891b2"/>
+    <text x="530" y="700" text-anchor="middle" font-weight="700">Vehiculos</text>
+    <text x="530" y="730" text-anchor="middle">Seguro, arranque, GPS</text>
+
+    <rect x="730" y="650" width="280" height="110" rx="16" fill="#fae8ff" stroke="#a21caf"/>
+    <text x="870" y="700" text-anchor="middle" font-weight="700">Hospital y Agonia</text>
+    <text x="870" y="730" text-anchor="middle">Respawn medico</text>
+
+    <rect x="1050" y="640" width="280" height="110" rx="16" fill="#e2e8f0" stroke="#334155"/>
+    <text x="1190" y="690" text-anchor="middle" font-weight="700">Admin y Modmenu</text>
+    <text x="1190" y="720" text-anchor="middle">Comandos de gestion</text>
+  </g>
+
+  <g stroke="#334155" stroke-width="3" fill="none" opacity="0.8">
+    <path d="M700 360 L235 270"/>
+    <path d="M700 360 L565 260"/>
+    <path d="M700 360 L905 260"/>
+    <path d="M700 360 L1205 270"/>
+    <path d="M700 530 L210 640"/>
+    <path d="M700 530 L530 650"/>
+    <path d="M700 530 L870 650"/>
+    <path d="M700 530 L1190 640"/>
+  </g>
+</svg>
